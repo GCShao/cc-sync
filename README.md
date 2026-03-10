@@ -1,12 +1,14 @@
 # cc-sync
 
+[English](./README_EN.md) | 简体中文
+
 将 `~/.claude/` 配置通过 Git 私有仓库同步到多台机器，推送时自动置空密钥，拉取时智能保留本地密钥。
 
 支持 **GitHub** / **Gitee** / **GitLab**。
 
 ---
 
-## Quick Start
+## 快速开始
 
 ### 前置要求
 
@@ -16,7 +18,7 @@
 ### 安装
 
 ```bash
-npm install -g cc-sync
+npm install -g @automati/cc-sync
 ```
 
 ### 1. 登录
@@ -120,7 +122,7 @@ statsig/
 ## 开发
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/GCShao/cc-sync.git
 cd cc-sync
 npm install
 npm test          # 运行测试

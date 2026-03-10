@@ -1,5 +1,5 @@
 {
-  "name": "cc-sync",
+  "name": "@automati/cc-sync",
   "version": "0.1.0",
   "description": "Claude Code 配置同步工具",
   "type": "module",
